@@ -1,0 +1,6 @@
+supplier_number,supplier_name,supplier_type,preferred_flag,location
+100001,Á Đông ADG,Primary,1,TP.HCM
+100002,Hữu Duyên Thành,Secondary,0,TP.HCM
+100003,Nhựa Đông Á,Secondary,0,Bình Dương
+100004,Polyme Việt,Backup,0,Đồng Nai
+100005,TPC Vina,Primary,1,TP.HCM

@@ -1,0 +1,7 @@
+material_code,material_name,material_group,uom,safety_stock_default,max_stock,lead_time_default,min_order_qty
+DM001,TUMA-B,Base Resin Black,KG,10000,30000,3,5000
+DM002,TUMA-BU,Base Resin Blue,KG,8000,25000,2,5000
+DM003,TUMA-W,Base Resin White,KG,10000,30000,3,5000
+DM004,TUMB-1,Color Mix Black,KG,3000,10000,4,2000
+DM005,TUMB-2,Color Mix Blue,KG,3000,10000,4,2000
+DM006,TUMB-W,Color Mix White,KG,2500,8000,3,2000

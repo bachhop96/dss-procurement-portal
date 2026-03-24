@@ -1,0 +1,8 @@
+product_code,product_name,product_type,uom,sizespec,category
+TIUB01B-20,Plastic Pipe 1.0mm 20m,Finished Good,EA,01,Pipe
+TIUB01B-100,Plastic Pipe 1.0mm 100m,Finished Good,EA,01,Pipe
+TIUB01B-500,Plastic Pipe 1.0mm 500m,Finished Good,EA,01,Pipe
+TIUB02B-100,Plastic Pipe 2.0mm 100m,Finished Good,EA,02,Pipe
+TIUB02B-500,Plastic Pipe 2.0mm 500m,Finished Good,EA,02,Pipe
+TIUB01BU-100,Plastic Pipe 1.0mm Blue 100m,Finished Good,EA,01,Pipe
+TIUB02W-100,Plastic Pipe 2.0mm White 100m,Finished Good,EA,02,Pipe

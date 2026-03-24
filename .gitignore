@@ -1,0 +1,11 @@
+# Database (tự tạo lại khi deploy)
+warehouse/dw.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Local settings
+.claude/
