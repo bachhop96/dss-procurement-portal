@@ -1,8 +1,6 @@
 supplier_number,supplier_name,supplier_type,preferred_flag,location
-100001.0,CÔNG TY CỔ PHẦN Á ĐÔNG ADG,Primary,1,Hồ Chí Minh
-100002.0,CÔNG TY TNHH SẢN XUẤT THƯƠNG MẠI VÀ DỊCH VỤ NHỰA HỮU DUYÊN THÀNH,Secondary,0,Hồ Chí Minh / Tây Ninh
-100003.0,CÔNG TY TNHH MỘT THÀNH VIÊN THƯƠNG MẠI DỊCH VỤ XUẤT NHẬP KHẨU HỢP TIẾN,Backup,0,Hồ Chí Minh
-100004.0,CÔNG TY TNHH PEGASUS POLYMERS VIỆT NAM,Secondary,0,Hồ Chí Minh / Hà Nội
-100007.0,CÔNG TY TNHH SẢN XUẤT NHỰA LONG AN,Secondary,0,Long An / Đồng Nai
-100011.0,CÔNG TY CỔ PHẦN NHỰA HÀ NỘI,Secondary,0,Hà Nội
-100009.0,US MASTERBATCH JOINT STOCK COMPANY,Secondary,0,Hà Nội
+100001,Á Đông ADG,Primary,1,TP.HCM
+100002,Hữu Duyên Thành,Secondary,0,TP.HCM
+100003,Nhựa Đông Á,Secondary,0,Bình Dương
+100004,Polyme Việt,Backup,0,Đồng Nai
+100005,TPC Vina,Primary,1,TP.HCM

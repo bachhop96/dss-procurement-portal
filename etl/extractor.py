@@ -354,8 +354,8 @@ def _generate_samples() -> None:
     #      DM004 OK, DM005 BELOW safety, DM006 OK
     inventory = pd.DataFrame([
         # code,    current_stock, unit_cost,  as_of_date
-        ("DM001", 15000,  75000.0, today),
-        ("DM002",  7500,  73000.0, today),   # BELOW safety 8000
+        ("DM001",  5000,  75000.0, today),
+        ("DM002",     0,  73000.0, today),   # BELOW safety 8000
         ("DM003", 12000,  74000.0, today),   # will breach in ~10 days
         ("DM004",  4500,  80000.0, today),
         ("DM005",  2200,  82000.0, today),   # BELOW safety 3000
@@ -431,7 +431,7 @@ def _generate_samples() -> None:
     # ── MPS — daily production plan for next 30 days ───────────────────────
     # Qty per product per day (realistic production volumes)
     daily_plan = {
-        "TIUB01B-100":  60,
+        "TIUB01B-100":  160,
         "TIUB01B-500":  20,
         "TIUB02B-100":  30,
         "TIUB01BU-100": 25,
